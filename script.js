@@ -23,6 +23,22 @@ function deleteLast() {
   display.value = display.value.slice(0, -1);
 }
 
+function toggleSign() {
+  const val = display.value;
+  if (!val || val === "Error" || val === "0") return;
+
+  if (/^-?\d*\.?\d+$/.test(val)) {
+    display.value = val.startsWith("-") ? val.slice(1) : `-${val}`;
+    return;
+  }
+
+  if (/\(-\d*\.?\d+\)$/.test(val)) {
+    display.value = val.replace(/\(-(\d*\.?\d+)\)$/, "$1");
+  } else if (/\d*\.?\d+$/.test(val)) {
+    display.value = val.replace(/(\d*\.?\d+)$/, "(-$1)");
+  }
+}
+
 function calculate() {
   const expr = display.value.trim();
   if (!expr) return;
