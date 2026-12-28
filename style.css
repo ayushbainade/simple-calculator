@@ -106,7 +106,3 @@ button:active {
 .equals:hover {
   background-color: #34d399;
 }
-
-.zero {
-  grid-column: span 2;
-}
