@@ -20,6 +20,15 @@ body {
   width: 320px;
 }
 
+.title {
+  margin: 0 0 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+  color: #cdd6f4;
+  letter-spacing: 0.03em;
+}
+
 .expression {
   min-height: 22px;
   font-size: 0.9rem;
